@@ -12,9 +12,9 @@ export const AboutSection = () => {
 			<div>
 				<h1 className="text-6xl font-bold pb-4">Martin Loretz</h1>
 				<p>
-					Hey, I&apos;m just a human trying to figure out how this universe works. I love engineering and building
-					stuff, like a computer out of logic gates, a screaming plant or a motorized bobbycar. I&apos;m interested in
-					physics, rockets, artificial intelligence and molecular biology.
+					Hey, I&apos;m just a human trying to figure out how this universe works. I love research, engineering and building
+					stuff, like a computer out of logic gates or a motorized Bobby Car. I&apos;m interested in
+					artificial intelligence, rockets, computation, physics and molecular biology. Optimist.
 				</p>
 				<br />
 				<SocialCard />
