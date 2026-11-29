@@ -52,11 +52,6 @@ export default function Home() {
 					))}
 				</div>
 			</Section>
-			<Section name="Online tools I made:">
-				{tools.map((tool) => (
-					<Tool key={tool.url} {...tool} />
-				))}
-			</Section>
 		</div>
 	);
 }

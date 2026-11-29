@@ -28,7 +28,6 @@ export default function RootLayout({
 					</div>
 					<Foother />
 				</main>
-				<SimpleAnalytics />
 			</body>
 		</html>
 	);
