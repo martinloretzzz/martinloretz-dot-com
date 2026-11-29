@@ -17,7 +17,7 @@ const postMap: Record<string, any> = {
 };
 
 const getBlogPost = (slug: string): PostMetadata | undefined => {
-	return blogPosts.find((post) => post.slug === slug);
+	return blogPosts.find((post) => post.slug === slug && !(post.external ?? false));
 };
 
 export async function generateMetadata({
