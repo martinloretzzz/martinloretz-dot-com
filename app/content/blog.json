@@ -1,26 +1,11 @@
 [
 	{
-		"slug": "https://arxiv.org/abs/2608.27460",
-		"date": "01/07/2026",
-		"author": "Martin Loretz, Sepp Hochreiter",
-		"title": "[paper] Accelerating LLM Inference via Vector Index Based Output Embeddings",
-		"description": "Large output embedding matrices create a significant memory bandwidth bottleneck during autoregressive decoding, especially for compact LLMs with large multilingual vocabularies. We reformulate the output projection followed by top-k token selection as a maximum inner product search over token embeddings and replace the dense vocabulary projection with an HNSW-based vector index.",
-		"external": true
-	},
-	{
-		"slug": "https://openreview.net/pdf?id=DnPhmFIanE",
-		"date": "01/07/2026",
-		"author": "Martin Loretz, Sepp Hochreiter",
-		"title": "[paper] CoupledNorm: Efficient Normalization via Shared RMS Statistics",
-		"description": "Normalization layers are treated as computationally inexpensive, yet they still introduce nonnegligible latency during autoregressive decoding. We propose CoupledNorm, a simple modification to Pre-Norm Transformer blocks that removes one of the two RMS calculations per layer.",
-		"external": true
-	},
-	{
 		"slug": "mnist-fpga",
 		"date": "02/07/2025",
 		"author": "Martin Loretz",
-		"title": "[paper] Discretized Boosted Decision Trees for High-Speed FPGA-Optimized Digit Recognition",
-		"description": "This paper presents a high-speed, FPGA-optimized implementation of boosted decision trees for handwritten digit recognition on the MNIST dataset, achieving a test set accuracy of 97.73% and a throughput of 640 million images per second on a Cyclone V FPGA."
+		"title": "Discretized Boosted Decision Trees for High-Speed FPGA-Optimized Digit Recognition",
+		"description": "This paper presents a high-speed, FPGA-optimized implementation of boosted decision trees for handwritten digit recognition on the MNIST dataset, achieving a test set accuracy of 97.73% and a throughput of 640 million images per second on a Cyclone V FPGA.",
+		"visible": false
 	},
 	{
 		"slug": "vector-index-cpu",
@@ -30,12 +15,12 @@
 		"description": "The input and output embedding layers of transformer-based LLMs are massive. For example, GPT-2's embeddings make up 38.5M out of 124M total parameters."
 	},
 	{
-		"visible": false,
 		"slug": "vector-index",
 		"date": "12/12/2024",
 		"author": "Martin Loretz",
 		"title": "Accelerate GPT Output Embedding computations with a Vector Index",
-		"description": "The input and output embeddings of transformer-based LLMs are massive. For example, GPT-2's embeddings make up 38.5M (50257 x 768) out of 124M total parameters (~30%)."
+		"description": "The input and output embeddings of transformer-based LLMs are massive. For example, GPT-2's embeddings make up 38.5M (50257 x 768) out of 124M total parameters (~30%).",
+		"visible": false
 	},
 	{
 		"slug": "mlp-activation-ratio",

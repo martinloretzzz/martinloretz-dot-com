@@ -5,13 +5,13 @@ export const SocialCard = () => {
 		'const email = atob("YmxvZ0BtYXJ0aW5sb3JldHouY29t"); const emailLink = document.getElementById("contact-email"); emailLink.innerText = email; emailLink.href = `mailto:${email}`;';
 	return (
 		<p>
-			<TwitterIcon size={16} />{" "}
-			<a target="_blank" rel="noreferrer" href="https://twitter.com/martinloretzzz">
+			<GithubIcon size={16} />{" "}
+			<a target="_blank" rel="noreferrer" href="https://github.com/martinloretzzz">
 				@martinloretzzz
 			</a>
 			<br />
-			<GithubIcon size={16} />{" "}
-			<a target="_blank" rel="noreferrer" href="https://github.com/martinloretzzz">
+			<TwitterIcon size={16} />{" "}
+			<a target="_blank" rel="noreferrer" href="https://twitter.com/martinloretzzz">
 				@martinloretzzz
 			</a>
 			<br />
